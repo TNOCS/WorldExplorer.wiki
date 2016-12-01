@@ -1,5 +1,3 @@
-# Lessons Learned
-
 Developing for Unity is quite easy at start, but I ran into several issues while developing for Hololens. Some of them I will document here.
 
 ## Using external DLLs

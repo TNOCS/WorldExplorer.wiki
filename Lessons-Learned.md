@@ -34,6 +34,10 @@ In the HoloToolkit, e.g. the Sharing section, they use the unsafe keyword for ce
 ## Deploy to HoloLens error: MicStreamSelector.dll
 After adding the [HoloToolkit-Unity](https://github.com/Microsoft/HoloToolkit-Unity) project as custom asset, we started having this error. The most annoying aspect was that I couldn't build a deployment project anymore. I had to manually add the dll from the HoloToolkit project to the appropriate folder. Although after doing that, the deploy would work, but in the output log, there was still an error message, complaining that the dll was not x86 compatible (even though it was). In the end, I removed that part from the (partially) imported HoloToolkit, and the error went away. 
 
+**IMPORTANT**: After going through the HoloToolkit in more detail, I noticed the following statement, which may resolve the issue (I didn't add the required Music Library capabilities): "Please make sure to add the Microphone and Music Library capabilities in your app, in Unity under  
+Edit -> Project Settings -> Player -> Settings for Windows Store -> Publishing Settings -> Capabilities  
+or in your Visual Studio Package.appxmanifest capabilities."
+
 ## Hololens emulator is not connected to Wifi
 The tiles are retrieved over Internet, so we need a live network connection. No matter what I did, the emulator's Internet connection always shows disconnected, even though sometimes, I could browse on the Internet (in Edge). If you do not have an Internet connection, the following may help:
 - Close the hololens emulator

@@ -38,8 +38,8 @@ After adding the [HoloToolkit-Unity](https://github.com/Microsoft/HoloToolkit-Un
 Edit -> Project Settings -> Player -> Settings for Windows Store -> Publishing Settings -> Capabilities  
 or in your Visual Studio Package.appxmanifest capabilities."
 
-## Hololens emulator is not connected to Wifi
-The tiles are retrieved over Internet, so we need a live network connection. No matter what I did, the emulator's Internet connection always shows disconnected, even though sometimes, I could browse on the Internet (in Edge). If you do not have an Internet connection, the following may help:
+## ## Deploying to the emulator issue
+When deploying to the emulator does not work (emulator freezes with the 'OS loading...' message in view), you may try this fix which works for me. It also applies when you don't have an Internet connection: since the tiles are retrieved over Internet, so we need a live network connection. No matter what I did, the emulator's Internet connection always shows disconnected, even though sometimes, I could browse on the Internet (in Edge). If you do not have an Internet connection, the following may help:
 - Close the hololens emulator
 - Open the `Hyper-V manager` (WINDOWS+S en type Hyper-V)
 - Go to `Virtual Switch Manager` in the right menu

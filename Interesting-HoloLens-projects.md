@@ -39,6 +39,9 @@ This is a toolkit style repo for code bits and components that do not run on Hol
 Kind of CSI demo, where many pictures are taken from the room, and added to the 3D depth model of the room. 
 [Youtube](https://www.youtube.com/watch?v=UGIU6A14Zf4)
 
+# Pokemon Demo
+[Github](https://github.com/KennyWdev/PokeLens-Demo), [Movie](http://www.digitaltrends.com/virtual-reality/pokmon-microsoft-hololens-poklens-github-demo-files)
+
 ## Fire door and extinguisher inspector
 [Youtube](https://www.youtube.com/watch?v=f_BqzPxxfro)
 

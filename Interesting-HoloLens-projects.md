@@ -4,11 +4,13 @@ Shows a collection of open source projects and demos that I've come across.
 
 ## Microsoft's contributions
 
-- [HolographicAcademy](https://github.com/Microsoft/HolographicAcademy): Great learning resource
+- [Holographic Academy tutorials](https://developer.microsoft.com/nl-nl/windows/holographic/academy): Great learning resource
+- [Holographic Academy source code](https://github.com/Microsoft/HolographicAcademy)
 - [HoloToolkit](https://github.com/Microsoft/HoloToolkit)
 - [HoloToolkit-Unity](https://github.com/Microsoft/HoloToolkit-Unity)
 - [WindowsDevicePortalWrapper](https://github.com/Microsoft/WindowsDevicePortalWrapper)
 - [GalaxyExplorer](https://github.com/Microsoft/GalaxyExplorer)
+- [HoloJS](https://github.com/Microsoft/HoloJS): **Provides a framework for creating holographic apps using JavaScript and WebGL**
 
 ## HoloLens CompanionKit
 [Link](https://github.com/Microsoft/HoloLensCompanionKit)

@@ -38,8 +38,23 @@ Mixed Remote View Compositor(MRVC) provides the ability for developers to incorp
      - Using an additional network connection, synchronize scene and input state data to reflect any changes to the world objects.
      - Composite a rendered frame of the scene object with PV camera image to re-create a mixed reality image.
 
+## Skype + Hololens
+Skype with Hololens is often mentioned for remote support. 
+- [Here](https://www.youtube.com/watch?v=rQg8ntWhe6Q) is an example were it is used to decorate a new location.
+- [Fraunhofer FIT](https://www.youtube.com/watch?v=1QFMPo5k6p0) uses it to connect a cable.
+
+## Bentley has also developed a couple of nice applications
+- [Overview on youtube](https://www.youtube.com/results?search_query=bentley+hololens)
+- [BIM model in 3D context](https://www.youtube.com/watch?v=ey1B0ExtviE)
+- [Plant maintenance I](https://www.youtube.com/watch?v=QTuKcm8s4QQ)
+- [Plant maintenance II](https://www.youtube.com/watch?v=lYptlaO9rKw). With logbook, avatar, warning indicator, graphs, placing virtual pipe]
+- [Subsurface investigation](https://www.youtube.com/watch?v=X5toh03lL7A&list=PLtGlRvNjq90-aGESA1OsYeVL09v0OjeJ0)
+
 ## London City Skyline
-[Link](https://www.youtube.com/watch?v=KilkHpM_-b0)
+[Link](https://www.youtube.com/watch?v=KilkHpM_-b0).
+
+## TouchLine GooRoo Assembly support
+[Link](https://www.youtube.com/watch?v=8f_Jt251oYQ) Fix the power cable of a device.
 
 ## CSI like Room Modeller 
 [Link](https://github.com/ywj7931/Hololens_Image_Based_Texture)

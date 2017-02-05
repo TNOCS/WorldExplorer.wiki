@@ -38,10 +38,10 @@ Mixed Remote View Compositor(MRVC) provides the ability for developers to incorp
      - Using an additional network connection, synchronize scene and input state data to reflect any changes to the world objects.
      - Composite a rendered frame of the scene object with PV camera image to re-create a mixed reality image.
 
-## Skype + Hololens
-Skype with Hololens is often mentioned for remote support. 
+## Skype + Hololens for remote support. 
 - [Here](https://www.youtube.com/watch?v=rQg8ntWhe6Q) is an example were it is used to decorate a new location.
 - [Fraunhofer FIT](https://www.youtube.com/watch?v=1QFMPo5k6p0) uses it to connect a cable.
+- [Japanese Airlines demo with a big engine](https://www.youtube.com/watch?v=RciYcA8X9EQ)
 
 ## Bentley has also developed a couple of nice applications
 - [Overview on youtube](https://www.youtube.com/results?search_query=bentley+hololens)
@@ -50,8 +50,18 @@ Skype with Hololens is often mentioned for remote support.
 - [Plant maintenance II](https://www.youtube.com/watch?v=lYptlaO9rKw). With logbook, avatar, warning indicator, graphs, placing virtual pipe]
 - [Subsurface investigation](https://www.youtube.com/watch?v=X5toh03lL7A&list=PLtGlRvNjq90-aGESA1OsYeVL09v0OjeJ0)
 
-## London City Skyline
-[Link](https://www.youtube.com/watch?v=KilkHpM_-b0).
+## GIS based application (for urban planning, oil & gas):
+- [London City Skyline](https://www.youtube.com/watch?v=KilkHpM_-b0).
+- [Geospatial-Intelligence-Viewer](https://forums.hololens.com/discussion/2564/prostar-geospatial-intelligence-viewer), which also has a [film on youtube](https://www.youtube.com/watch?v=L-x_lZn3w4I).
+- [Holo Terrain from Windows Store](https://www.youtube.com/watch?time_continue=2&v=8L8DwfeUypQ)
+- [Using ESRI 3D data](https://www.youtube.com/watch?v=hE9GXpZTwAs)
+
+## Medical examples
+- [MediSIM demo - HoloLens abdominal simulator](https://www.youtube.com/watch?v=JGiVVObY0Ew)
+- [Hololens build 2016 conference - installed by default on Hololens](https://www.youtube.com/watch?v=GBs471Ki8HE). [Other version](https://www.youtube.com/watch?v=h4M6BTYRlKQ).
+
+## Trading floor 
+- [Example](https://www.youtube.com/watch?v=0NogltmewmQ)
 
 ## TouchLine GooRoo Assembly support
 [Link](https://www.youtube.com/watch?v=8f_Jt251oYQ) Fix the power cable of a device.

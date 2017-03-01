@@ -45,6 +45,9 @@ Mixed Remote View Compositor(MRVC) provides the ability for developers to incorp
 - [Fraunhofer FIT](https://www.youtube.com/watch?v=1QFMPo5k6p0) uses it to connect a cable.
 - [Japanese Airlines demo with a big engine](https://www.youtube.com/watch?v=RciYcA8X9EQ)
 
+## Smart home
+- Turn on/off your lights, tv, sonos, see the sensor status and much more in my TNO colleague Arnoud de Jong's home [here](https://www.youtube.com/watch?v=PdoZ_nE33ag).
+
 ## Bentley has also developed a couple of nice applications
 - [Overview on youtube](https://www.youtube.com/results?search_query=bentley+hololens)
 - [BIM model in 3D context](https://www.youtube.com/watch?v=ey1B0ExtviE)
@@ -102,7 +105,6 @@ Air tap or click with the clicker to take a photo/post it to the Face API
 ## HoloLens + BIM: 
 [Link](https://github.com/rondagdag/hololens-littlebits)
 Building information modeling (BIM) design and construction validation tool in Hololens. The idea is to overlay a BIM model over Real World in Hololens and have IoT and BIM content integration. https://www.youtube.com/watch?v=1SLxA_5NHI8 
-
 
 # Alternatives
 ## ODG 4K AR preview (no gesture control – small mousepad on the glasses)

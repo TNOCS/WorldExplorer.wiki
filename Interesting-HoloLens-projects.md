@@ -20,7 +20,7 @@ This is a toolkit style repo for code bits and components that do not run on Hol
 ### [Holographic Remoting Host](https://github.com/Microsoft/HoloLensCompanionKit/blob/master/RemotingHostSample/README.md)
 This code sample shows how to create a desktop or UWP app that provides holographic content via remoting. Holographic remoting allows your app to host holographic content on a desktop PC, or on a UWP device such as the XBox One, allowing access to more system resources and making it possible to integrate holographic views into existing desktop PC software. This code sample includes desktop, UWP, and UWP XAML projects that all provide remoting content.
 
-To enable it while working with Unity, see [here](https://developer.microsoft.com/en-us/windows/holographic/unity_play_mode).
+To enable it while working with Unity, see [here](https://developer.microsoft.com/en-us/windows/holographic/unity_play_mode) or follow this [guide](https://blogs.unity3d.com/2016/09/29/introducing-holographic-emulation).
 
 ### [HoloLens Commander](https://github.com/Microsoft/HoloLensCompanionKit/blob/master/HoloLensCommander/README.md)
 HoloLens Commander is a Universal Windows application that demonstrates using the Windows Device Portal in a classroom environment. It enables observation and management of one or more HoloLens devices. This application is built upon the open source Windows Device Portal Wrapper project and is used by the Microsoft HoloLens team in the Holographic Academy.

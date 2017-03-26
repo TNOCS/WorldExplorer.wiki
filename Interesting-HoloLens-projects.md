@@ -54,9 +54,11 @@ Mixed Remote View Compositor(MRVC) provides the ability for developers to incorp
 - [Plant maintenance I](https://www.youtube.com/watch?v=QTuKcm8s4QQ)
 - [Plant maintenance II](https://www.youtube.com/watch?v=lYptlaO9rKw). With logbook, avatar, warning indicator, graphs, placing virtual pipe]
 - [Subsurface investigation](https://www.youtube.com/watch?v=X5toh03lL7A&list=PLtGlRvNjq90-aGESA1OsYeVL09v0OjeJ0)
+- [AVEVA - 3D oil platform](https://www.youtube.com/watch?v=pLMTKN_Wn3c)
 
 ## GIS based application (for urban planning, oil & gas):
 - [London City Skyline](https://www.youtube.com/watch?v=KilkHpM_-b0).
+- [ESRI City engine](https://www.youtube.com/watch?v=LJmSig_MNc4).
 - [Geospatial-Intelligence-Viewer](https://forums.hololens.com/discussion/2564/prostar-geospatial-intelligence-viewer), which also has a [film on youtube](https://www.youtube.com/watch?v=L-x_lZn3w4I).
 - [Holo Terrain from Windows Store](https://www.youtube.com/watch?time_continue=2&v=8L8DwfeUypQ)
 - [Using ESRI 3D data](https://www.youtube.com/watch?v=hE9GXpZTwAs)

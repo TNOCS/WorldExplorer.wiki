@@ -44,6 +44,7 @@ Mixed Remote View Compositor(MRVC) provides the ability for developers to incorp
 - [Here](https://www.youtube.com/watch?v=rQg8ntWhe6Q) is an example were it is used to decorate a new location.
 - [Fraunhofer FIT](https://www.youtube.com/watch?v=1QFMPo5k6p0) uses it to connect a cable.
 - [Japanese Airlines demo with a big engine](https://www.youtube.com/watch?v=RciYcA8X9EQ)
+- [VR + Hololens for remote support](https://www.youtube.com/watch?v=vs--gu9q91s)
 
 ## Smart home
 - Turn on/off your lights, tv, sonos, see the sensor status and much more in my TNO colleague Arnoud de Jong's home [here](https://www.youtube.com/watch?v=PdoZ_nE33ag).

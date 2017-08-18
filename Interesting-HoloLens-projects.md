@@ -63,6 +63,7 @@ Mixed Remote View Compositor(MRVC) provides the ability for developers to incorp
 - [Geospatial-Intelligence-Viewer](https://forums.hololens.com/discussion/2564/prostar-geospatial-intelligence-viewer), which also has a [film on youtube](https://www.youtube.com/watch?v=L-x_lZn3w4I).
 - [Holo Terrain from Windows Store](https://www.youtube.com/watch?time_continue=2&v=8L8DwfeUypQ)
 - [Using ESRI 3D data](https://www.youtube.com/watch?v=hE9GXpZTwAs)
+- [Architecture example](https://blogs.microsoft.com/transform/feature/design-revolution-microsoft-hololens-mixed-reality-changing-architects-world/?ocid=newsletter_ema_omc_hol_architects) and [video](https://www.youtube.com/watch?time_continue=4&v=1gmkJqW0WFQ)
 
 ## Medical examples
 - [MediSIM demo - HoloLens abdominal simulator](https://www.youtube.com/watch?v=JGiVVObY0Ew)
